@@ -4,13 +4,13 @@ const requireRole = require("../middlewares/role.middleware");
 const auth = require("../middlewares/auth.middleware");
 
 // ดูประวัติทั้งหมด
-router.get("/", auth, requireRole(["admin", "staff"]), historyCtrl.list);
+router.get("/", auth, requireRole(["admin", "user"]), historyCtrl.list);
 
 // ดูประวัติของอุปกรณ์ตัวเดียว
 router.get(
   "/equipment/:equipmentId",
   auth,
-  requireRole(["admin", "staff"]),
+  requireRole(["admin", "user"]),
   historyCtrl.listByEquipment,
 );
 

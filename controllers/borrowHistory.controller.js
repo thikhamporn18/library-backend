@@ -2,7 +2,7 @@ const BorrowHistory = require("../models/borrowHistory.model");
 const Equipment = require("../models/equipment.model");
 
 /**
- * 📌 ดูประวัติทั้งหมด (admin ดูได้ทั้งหมด / staff ดูของตัวเอง)
+ * 📌 ดูประวัติทั้งหมด (admin ดูได้ทั้งหมด / user ดูของตัวเอง)
  */
 exports.list = async (req, res) => {
   try {

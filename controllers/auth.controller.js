@@ -22,7 +22,7 @@ exports.register = async (req, res) => {
     username: username.toLowerCase(),
     displayName,
     passwordHash,
-    role: "staff",
+    role: "user",
   });
 
   const token = signToken(user);

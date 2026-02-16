@@ -23,14 +23,24 @@ const borrowHistorySchema = new mongoose.Schema({
     default: Date.now 
   },
 
+  dueDate: {              // ✅ วันครบกำหนด
+    type: Date,
+    required: true
+  },
+
   returnedAt: { 
     type: Date, 
     default: null 
   },
 
+  fine: {                 // ✅ ค่าปรับ
+    type: Number,
+    default: 0
+  },
+
   status: { 
     type: String, 
-    enum: ['borrowed', 'returned'], 
+    enum: ['borrowed', 'returned', 'overdue'], 
     default: 'borrowed' 
   }
 
